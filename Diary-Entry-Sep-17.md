@@ -1,0 +1,1 @@
+Tania informed me in early August (luckily) that that can’t start me in Second half – which I was half expecting given the presentations and other elements the team from ’16 did in the 1st half year 2017. So that gives me (woo hoo) virtually 6 months extension. This meant that I took a month off effectively… Bad move. 
