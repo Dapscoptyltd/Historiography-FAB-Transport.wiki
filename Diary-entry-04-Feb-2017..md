@@ -1,0 +1,6 @@
+
+I’ve been working steadily for a few months, heading towards a daily routine of working on the thesis and background research. I’m currently pouring over Horner’s “The Gunners” and making extensive notes in Historiography - Horner.docx. Also started is reading the Margaret book “UMMM”.  
+Today I have reached the end of the introduction to the Horner book, and will skim the Gallipoli experience and move directly to the Western Front. 
+I had a long conversation with Debbie who has completed the transcription of the third diary and is now working on the next of the photocopied volumes. The first volume was checked for when Grandad had embarked – which was July 1916. A photograph of the training ground and reinforcements appears on page 83 – a resource from the RAAHS. Debbie and I discussed a few matters related to the diaries. First was the names and service numbers – this appears to be related to the newssheet subscription fees or membership of the group involved in that. The second was the message related to the second diary about sending the diary materials to Maud Lewington. She is working towards completing this as soon as possible. 
+I have to send the contact details for our AWM historian contact. 
+
